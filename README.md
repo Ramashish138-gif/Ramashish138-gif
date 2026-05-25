@@ -1,16 +1,40 @@
-## Hi there 👋
+# Hi, I'm Ramashish Kumar 👋
 
-<!--
-**Ramashish138-gif/Ramashish138-gif** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Python Developer | Web Scraping & Automation | .NET Backend Engineer
 
-Here are some ideas to get you started:
+## 🚀 About Me
+- 🔭 Currently building web scraping & data engineering projects
+- 💼 Software Engineer at Blu Parrot, Gurugram
+- 🌱 Learning Python, Data Pipelines & Cloud
+- 👯 Open to work — Python Developer / Data Engineer roles
+- 📍 Gurugram, India
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tech Stack
+**Scraping & Automation**
+Python | Playwright | BeautifulSoup | Requests | Selenium
+
+**Backend**
+C# | ASP.NET Core | .NET Web API | Entity Framework
+
+**Data**
+Pandas | SQL Server | MySQL | PostgreSQL
+
+**Tools**
+Git | Docker | Postman | VS Code
+
+## 📂 Featured Projects
+
+### 🔍 Trustpilot Review Scraper
+- Scrapes reviews using Playwright + Next.js internal API
+- Auto-pagination, CSV export
+- [View Project](https://github.com/Ramashish138-gif/Trustpilot_Review_Scraper)
+
+### 🕷️ Web Crawlers (C#)
+- Production web crawlers at Blu Parrot
+- [View Project](https://github.com/Ramashish138-gif/WebCrawlers)
+
+## 📊 GitHub Stats
+![Ramashish's GitHub stats](https://github-readme-stats.vercel.app/api?username=Ramashish138-gif&show_icons=true&theme=radical)
+
+## 📫 Connect With Me
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=flat&logo=linkedin)](https://linkedin.com/in/ramashish-kumar-826412201)
