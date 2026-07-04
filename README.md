@@ -29,7 +29,7 @@ Git | Docker | Postman | VS Code
 - Auto-pagination, CSV export
 - [View Project](https://github.com/Ramashish138-gif/Trustpilot_Review_Scraper)
 
-  ### 🛒 Amazon India Scraper
+  ### 🛒 Amazon India search Scraper
 - Scrapes 328 products across 20 pages automatically for phone
 - Clean data extraction with Regex
 - CSV + JSON export
